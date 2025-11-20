@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SoulSpace — Voice Chatbot</title>
+  <link rel="stylesheet" href="chatbot.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SoulSpace Chatbot (Voice)</h1>
+      <p class="note">Chat with the SoulSpace assistant using text or voice. Works locally with the built-in server.</p>
+    </header>
+
+    <main>
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <div class="controls">
+        <input id="userInput" placeholder="Type a message or press 🎤" />
+        <button id="sendBtn">Send</button>
+        <button id="voiceBtn" title="Start voice input">🎤</button>
+      </div>
+
+      <div id="status" class="status">Status: Ready</div>
+    </main>
+
+    <footer>
+      <small>Powered by the local SoulSpace assistant. Voice features depend on your browser support.</small>
+    </footer>
+  </div>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>
